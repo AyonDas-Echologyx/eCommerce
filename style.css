@@ -1,0 +1,294 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Helvetica, Arial, sans-serif;
+}
+
+body {
+  color: #111;
+}
+
+/* Top Bar */
+.top-bar {
+  background: #000;
+  color: #fff;
+  text-align: center;
+  padding: 8px 0;
+  font-size: 14px;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 5%;
+  border-bottom: 1px solid #eee;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 22px;
+}
+
+.logo span {
+  font-weight: 400;
+}
+
+.nav a {
+  margin: 0 16px;
+  text-decoration: none;
+  color: #000;
+  font-size: 15px;
+}
+
+.icons i,
+.icons span {
+  margin-left: 18px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 720px;
+  background: #dcd7cf;
+  /* beige tone from figma */
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  padding: 0 8%;
+}
+
+/* Text */
+.hero-content {
+  z-index: 2;
+  max-width: 520px;
+}
+
+.hero-content h1 {
+  font-size: 35px;
+  font-weight: 600;
+  line-height: 1.2;
+  margin-bottom: 28px;
+  color: #111;
+}
+
+/* Button */
+.btn {
+  display: inline-block;
+  background: #000;
+  color: #fff;
+  padding: 14px 36px;
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background: #222;
+}
+
+/* Image on right */
+.hero-image {
+  position: absolute;
+  right: 8%;
+  bottom: 0;
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+}
+
+.hero-image img {
+  height: 100%;
+  width: auto;
+  object-fit: contain;
+}
+
+/* Arrows */
+.hero-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 42px;
+  color: #fff;
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 3;
+  opacity: 0.8;
+}
+
+.hero-arrow:hover {
+  opacity: 1;
+}
+
+.hero-arrow.left {
+  left: 20px;
+}
+
+.hero-arrow.right {
+  right: 20px;
+}
+
+
+/* COLLECTION */
+.collection {
+  padding: 80px 5%;
+  text-align: center;
+}
+
+.collection h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.center {
+  display: inline-block;
+  margin-bottom: 50px;
+}
+
+.collection-slider {
+  position: relative;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 60px; /* space for arrows */
+}
+
+.collection-track {
+  display: flex;
+  gap: 30px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+}
+
+.collection-track::-webkit-scrollbar {
+  display: none;
+}
+
+.card {
+  flex: 0 0 auto;
+  scroll-snap-align: start;
+}
+
+.card img {
+  width: 280px;
+  height: 420px;
+  object-fit: cover;
+  display: block;
+}
+
+.slider-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.slider-arrow.left {
+  left: -10px;
+}
+
+.slider-arrow.right {
+  right: -10px;
+}
+
+/* Newsletter Banner */
+.newsletter-banner {
+  height: 550px;
+  background: #ddd;
+  background-image: url('/images/Banner\ 2.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0 8%;
+}
+
+.banner-text {
+  text-align: left;
+  max-width: 400px;
+}
+
+.banner-text h2 {
+  margin-bottom: 20px;
+}
+
+/* Image Grid */
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 20px;
+  padding: 60px 5%;
+}
+
+.image-grid img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+/* Footer */
+.footer {
+  padding: 60px 5%;
+  background: #f7f7f7;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.footer-newsletter form {
+  display: flex;
+  gap: 10px;
+}
+
+.footer-newsletter input {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.footer-newsletter button {
+  background: #111;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+}
+
+.footer-columns {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.footer-columns h4 {
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.footer-columns ul {
+  list-style: none;
+}
+
+.footer-columns li {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.copyright {
+  text-align: center;
+  font-size: 12px;
+}
